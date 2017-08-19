@@ -2,4 +2,3 @@
 
 The kit combines three powerful open source tools to achieve these goals: Ball Aerospace Corporation's COSMOS command and control platform for embedded systems (http://cosmosrb.com/), NASA's cFS (https://cfs.gsfc.nasa.gov/), and NASA's 42 simulator (https://sourceforge.net/projects/fortytwospacecraftsimulation/).
 
-   
