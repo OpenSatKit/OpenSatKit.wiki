@@ -4,4 +4,5 @@ The kit combines three powerful open source tools to achieve these goals: Ball A
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Block%20Diagram.jpg)
 
+For installation instructions go to (https://opensatkit.github.io/journal/Installation-Guide.html).
 
