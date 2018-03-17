@@ -4,5 +4,16 @@ The kit combines three powerful open source tools to achieve these goals: Ball A
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Block%20Diagram.jpg)
 
-For installation instructions go to (https://opensatkit.github.io/journal/Installation-Guide.html).
+Follow these instructions to get started...
+
+# 1. Install OpenSatKit
+
+Follow the installation instructions at (https://opensatkit.github.io/journal/Installation-Guide.html).
+
+# 2. Run OpenSatKit
+
+Open a terminal window 
+
+
+# 3. Start learning the Core Flight System
 
