@@ -6,14 +6,24 @@ The kit combines three powerful open source tools to achieve these goals: Ball A
 
 Follow these instructions to get started...
 
-# 1. Install OpenSatKit
+##  1. Install OpenSatKit
 
 Follow the installation instructions at (https://opensatkit.github.io/journal/Installation-Guide.html).
 
-# 2. Run OpenSatKit
+## 2. Run OpenSatKit
 
-Open a terminal window 
+Open a terminal window, change directory to OpenSatKit/cosmos, and launch COSMOS by typing "ruby Launcher". Next click the  "cFS Starter Kit" button to launch the OpenSatKit home page.
 
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Launch%20COSMOS.jpg)
 
-# 3. Start learning the Core Flight System
+Click the green "Start cFS" button to start the cFS. A new terminal window will open displaying the startup messages. This window is not used to interact with the flight software (FSW), it only displays logs messages written by the FSW. 
 
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Start%20cFS.jpg)
+
+All interaction with the FSW is through OpenSatKit Windows or the COSMOS command and telemetry server. The following figure shows the cFS apps include with the kit.
+
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20cFS%20App%20Scr.png)
+
+## 3. Start learning the Core Flight System
+
+the OpenSatKit User's Guide is the best place to start learning about how to use the kit to learn about the cFS. Training slides and tutorials will be coming soon... 
