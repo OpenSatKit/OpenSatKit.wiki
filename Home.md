@@ -24,6 +24,8 @@ All interaction with the FSW is through OpenSatKit Windows or the COSMOS command
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20cFS%20App%20Scr.png)
 
+[OSK Tour](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/docs/OSK_Tour.pdf) Provides an overview of the features. 
+
 ## 3. Start learning the Core Flight System
 
 The OpenSatKit User's Guide located in /OpenSatKit/docs is the best place to start learning about how to use the kit to learn about the cFS. Training slides and tutorials will be coming soon... 
