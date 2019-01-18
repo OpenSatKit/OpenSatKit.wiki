@@ -29,3 +29,51 @@ All interaction with the FSW is through OpenSatKit Windows or the COSMOS command
 ## 3. Start learning the Core Flight System
 
 The OpenSatKit User's Guide located in /OpenSatKit/docs is the best place to start learning about how to use the kit to learn about the cFS. Training slides and tutorials will be coming soon... 
+
+## 4. Design Your Mission
+
+Mission design is a complex process with many technical trades. This overview highlights the important steps and their relevance to FSW and the OSK.  It primarily asks questions to help you think about your own situation.  If you are interested in training or consultation services please email me at dmccomas63@gmail.com.
+There are two common cFS architectural views: the layered view and the app view (a.k.a. lollipop diagram). The blue components are from the cFS, the yellow components are from OSK, and the green components are mission specific. 
+
+
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Layered%20Arch.png)
+
+
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20App%20Arch.png)
+
+
+## A. Concept of operations and system requirements
+
+###    1. What are the primary objectives of the mission?
+_The complexity of the FSW solution should correspond to the mission complexity. Maintain a balance between over simplification and “what if” scenarios postulating every conceivable problem or failure. There are challenges with operating and maintaining a remote system that need addressing and the cFS architecture and reusable apps help with many of them.
+The robustness, reliability, data retention, and diagnostics should focus on the mission objectives. For example, if it’s a tech demo mission then if possible record all of the relevant data associated with the demo and preserve it across processor resets._
+
+###    2. What is the orbit (or orbits) and what communications will be available for each phase of the mission?
+_This will drive the data recording requirements._
+
+###    3. What are the attitude determination and control (ADC) accuracy requirements?
+_The ADC accuracy often drives the real-time response and system synchronization requirements. Tight pointing requirements are often because of an instrument that will have similar real-time requirements._
+
+###    4. How long is the mission?
+_The duration will influence onboard FSW maintenance and fault detection isolation and recovery requirement (FIDR) requirements_
+
+## B. Hardware architecture
+_The processor, memory, and device interface selection criteria, are a combination of mission requirements and other subsystem (non-FSW) design constraints and interfaces. Project managers and engineers make trades between subsystems and far too often Size, Weight, and Power (SWaP) are the dominant trade criteria. FSW should have equal weighting and the entire mission lifecycle should be taken into consideration._
+
+_Use the resources at https://coreflightsystem.org/ to understand which platforms are available from the cFS community. You will be responsible for developing the green components platform layer in the layered architecture diagram._
+
+_Once you start using the target board you can still use OSK but you will have to customize the interface between COSMOS and the cFS. The level of effort depends upon the platform’s hardware I/O and operating system. If the board supports Ethernet and the OS supports the IP stack then it is trivial._
+
+## C. Applications and Libraries
+
+_As shown above OSK comes preconfigured with cFS apps (blue) and kit apps (yellow). You can use this environment to configure/test cFS apps for your mission, develop new mission apps, and develop preliminary mission system tests and operations scripts._
+
+_There’s nothing restricting kit apps or libraries from being used for a mission, but note that they have not been formally tested_
+
+_Use the resources at https://coreflightsystem.org/ to understand which apps are available from the cFS community._
+
+## D. Ground system
+
+_What ground system are you using for FSW development & test, spacecraft integration & test, and operations?_
+
+_If you change ground systems you should define a strategy for command-telemetry definition translations and app table tool migration._
