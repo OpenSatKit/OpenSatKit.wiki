@@ -16,7 +16,7 @@ Please be patient, the installation can take over 30 minutes.
 
 ## 2. Run OpenSatKit
 
-Open a terminal window, change directory to OpenSatKit/cosmos, and launch COSMOS by typing "ruby Launcher". Next click the  "cFS Starter Kit" button to launch the OpenSatKit home page.
+Open a terminal window, change directory to OpenSatKit-master/cosmos, and launch COSMOS by typing "ruby Launcher". Next click the  "cFS Starter Kit" button to launch the OpenSatKit home page.
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Launch%20COSMOS.jpg)
 
