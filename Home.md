@@ -8,10 +8,11 @@ Follow these instructions to get started...
 
 ##  1. Install OpenSatKit
 
-Follow the installation instructions at (https://opensatkit.github.io/journal/Installation-Guide.html).
-<p>Currently only <b>Ubuntu</b> is supported. Copy, paste, and run the following shell script in an Ubuntu terminal window.</p>
+Currently only **Ubuntu** is supported. Copy and paste the following line in an Ubuntu terminal window to run the installation shell script.
 
-<p class="line1"><span unselectable="on">$ </span>bash &lt;(\wget -qO- https://raw.githubusercontent.com/OpenSatKit/OpenSatKit/vendor/install.sh)<span class="cursor1" unselectable="on">_</span></p>
+_**bash &lt;(\wget -qO- https://raw.githubusercontent.com/OpenSatKit/OpenSatKit/vendor/install.sh)**_
+
+Please be patient, the installation can take over 30 minutes.
 
 ## 2. Run OpenSatKit
 
