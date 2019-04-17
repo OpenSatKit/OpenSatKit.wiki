@@ -64,7 +64,7 @@ _The duration will influence onboard FSW maintenance and fault detection isolati
 ## B. Hardware architecture
 _The processor, memory, and device interface selection criteria, are a combination of mission requirements and other subsystem (non-FSW) design constraints and interfaces. Project managers and engineers make trades between subsystems and far too often Size, Weight, and Power (SWaP) are the dominant trade criteria. FSW should have equal weighting and the entire mission lifecycle should be taken into consideration._
 
-_Use the resources at https://coreflightsystem.org/ to understand which platforms are available from the cFS community. You will be responsible for developing the green components platform layer in the layered architecture diagram._
+_Use the resources at the [cFS Community](https://opensatkit.github.io/menu/community.html) to understand which platforms are available from the cFS community. You will be responsible for developing the green components platform layer in the layered architecture diagram._
 
 _Once you start using the target board you can still use OSK but you will have to customize the interface between COSMOS and the cFS. The level of effort depends upon the platform’s hardware I/O and operating system. If the board supports Ethernet and the OS supports the IP stack then it is trivial._
 
@@ -74,7 +74,7 @@ _As shown above OSK comes preconfigured with cFS apps (blue) and kit apps (yello
 
 _There’s nothing restricting kit apps or libraries from being used for a mission, but note that they have not been formally tested_
 
-_Use the resources at https://coreflightsystem.org/ to understand which apps are available from the cFS community._
+_Use the resources at [cFS Community](https://opensatkit.github.io/menu/community.html) to understand which apps are available from the cFS community._
 
 ## D. Ground system
 
