@@ -36,7 +36,7 @@ The OpenSatKit User's Guide located in /OpenSatKit/docs is the best place to sta
 
 ## 4. Design Your Mission
 
-Mission design is a complex process with many technical trades. This overview highlights the important steps and their relevance to FSW and the OSK.  It primarily asks questions to help you think about your own situation.  If you are interested in training or consultation services please email me at dmccomas63@gmail.com.
+Mission design is a complex process with many technical trades. This overview highlights the important steps and their relevance to FSW and the OSK.  It primarily asks questions to help you think about your own situation.  If you are interested in training or consultation services please send an email to [OSK Support](dmccomas63@gmail.com) .
 There are two common cFS architectural views: the layered view and the app view (a.k.a. lollipop diagram). The blue components are from the cFS, the yellow components are from OSK, and the green components are mission specific. 
 
 
