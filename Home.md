@@ -8,7 +8,7 @@ Follow these instructions to get started...
 
 ##  1. Install OpenSatKit
 
-Currently only **Ubuntu** is supported. Copy and paste the following line in an Ubuntu terminal window to run the installation shell script.
+Currently only **Ubuntu** is supported. Copy and paste the following line in an Ubuntu terminal window to run the installation shell script. Root privilege is required to install and run OpenSatKit.
 
 _**bash &lt;(\wget -qO- https://raw.githubusercontent.com/OpenSatKit/OpenSatKit/vendor/install.sh)**_
 
