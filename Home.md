@@ -24,15 +24,11 @@ Click the green "Start cFS" button to start the cFS. A new terminal window will 
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Start%20cFS.jpg)
 
-All interaction with the FSW is through OpenSatKit Windows or the COSMOS command and telemetry server. The following figure shows the cFS apps include with the kit.
-
-![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20cFS%20App%20Scr.png)
-
-[OSK Tour](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/docs/OSK_Tour.pdf) Provides an overview of the features. 
+All interaction with the FSW is through OpenSatKit Windows or the COSMOS command and telemetry server. The screen shot above shows the cFS apps included with the kit.
 
 ## 3. Start learning the Core Flight System
 
-The OpenSatKit User's Guide located in /OpenSatKit/docs is the best place to start learning about how to use the kit to learn about the cFS. Training slides and tutorials will be coming soon... 
+OSK comes pre-configured for a fictitious spacecraft called Simple Satellite(SimSat) to provide context for learning the cFS.  [OSK Quick Start](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/docs/OSK_Tour.pdf) is the best place to get an OSK overview and to start using its features. The OpenSatKit User's Guide located in /OpenSatKit/docs provides a more in depth description of OSK.  OSK is designed to have learning material integrated with the screens to provide an interactive learning environment. 
 
 ## 4. Design Your Mission
 
