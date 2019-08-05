@@ -38,7 +38,8 @@ OSK is considered a cFS Distribution. It's primarily a cFS learning platform but
 
 ## 4. Manage Applications
 
-OSK comes pre-configured with the following SimSat applications. 
+OSK comes pre-configured with the following SimSat applications. This 'lollipop' diagram depicts all of the applications  
+communicating on the cFE's Software Bus with some external interfaces identified.  
 
 ![SimSat Applications](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/SimSat-Bubble.jpg)
 
@@ -47,11 +48,11 @@ OSK provides tools for adding, removing, and creating new applications.
 ## 5. Design Your Mission
 
 Mission design is a complex process with many technical trades. This overview highlights the important steps and their relevance to FSW and the OSK.  It primarily asks questions to help you think about your own situation.  If you are interested in training or consultation services please send an email to <a href="mailto:dmccomas63@gmail.com">OSK Support</a>.
-There are two common cFS architectural views: the layered view and the app view (a.k.a. lollipop diagram). The blue components are from the cFS, the yellow components are from OSK, and the green components are mission specific. 
-
+It's helpful to consider both architectural views. The layered view shows that the cFE Framework must be ported to the mission's target platform.
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Layered%20Arch.png)
 
+The lollipop diagram shows which applications need to be developed for a mission. 
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20App%20Arch.png)
 
