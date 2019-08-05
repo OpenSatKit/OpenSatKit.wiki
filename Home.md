@@ -30,7 +30,7 @@ All interaction with the FSW is through OpenSatKit Windows or the COSMOS command
 
 OSK comes pre-configured for a fictitious spacecraft called Simple Satellite(SimSat) to provide context for learning the cFS.  [OSK Quick Start](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/docs/OSK_Tour.pdf) is the best place to get an OSK overview and to start using its features. The OpenSatKit User's Guide located in /OpenSatKit/docs provides a more in depth description of OSK.  OSK is designed to have learning material integrated with the screens to provide an interactive learning environment. 
 
-The cFS's 3-tiered architecture is shown below. NASA maintains the [cFE Framework](https://github.com/nasa/cFE)cFE Framework which is released under the Apache 2.0 license. The cFS user community including NASA contributes platform ports and applications.  
+The cFS's 3-tiered architecture is shown below. NASA maintains the [cFE Framework](https://github.com/nasa/cFE) which is released under the Apache 2.0 license. The cFS user community including NASA contributes platform ports and applications.  
 
 ![cFS Layer Architecture](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/cFS_Layered_Arch.png)
 
