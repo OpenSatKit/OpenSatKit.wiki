@@ -32,7 +32,7 @@ OSK comes pre-configured for a fictitious spacecraft called Simple Satellite(Sim
 
 The cFS's 3-tiered architecture is shown below. NASA maintains the [cFE Framework](https://github.com/nasa/cFE)cFE Framework which is released under the Apache 2.0 license. The cFS user community including NASA contributes platform ports and applications.  
 
-![cFS Layered Architecture]((https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/cFS_Layered_Arch.png)
+![cFS Layer Architecture](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/cFS_Layered_Arch.png)
 
 OSK is considered a cFS Distribution. It's primarily a cFS learning platform but it can also be used as an application development environment and even reconfigured so the COSMOS front end interfaces to a remote target. This is a powerful application technology development environment because it supports a "write once run anywhere the cFS Framework has been ported" paradigm. 
 
