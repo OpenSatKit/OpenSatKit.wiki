@@ -26,11 +26,25 @@ Click the green "Start cFS" button to start the cFS. A new terminal window will 
 
 All interaction with the FSW is through OpenSatKit Windows or the COSMOS command and telemetry server. The screen shot above shows the cFS apps included with the kit.
 
-## 3. Start learning the Core Flight System
+## 3. Learn the Core Flight System
 
 OSK comes pre-configured for a fictitious spacecraft called Simple Satellite(SimSat) to provide context for learning the cFS.  [OSK Quick Start](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/docs/OSK_Tour.pdf) is the best place to get an OSK overview and to start using its features. The OpenSatKit User's Guide located in /OpenSatKit/docs provides a more in depth description of OSK.  OSK is designed to have learning material integrated with the screens to provide an interactive learning environment. 
 
-## 4. Design Your Mission
+The cFS's 3-tiered architecture is shown below. NASA maintains the [cFE Framework](https://github.com/nasa/cFE)cFE Framework which is released under the Apache 2.0 license. The cFS user community including NASA contributes platform ports and applications.  
+
+![cFS Layered Architecture]((https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/cFS_Layered_Arch.png)
+
+OSK is considered a cFS Distribution. It's primarily a cFS learning platform but it can also be used as an application development environment and even reconfigured so the COSMOS front end interfaces to a remote target. This is a powerful application technology development environment because it supports a "write once run anywhere the cFS Framework has been ported" paradigm. 
+
+## 4. Manage Applications
+
+OSK comes pre-configured with the following SimSat applications. 
+
+![SimSat Applications](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/SimSat-Bubble.jpg)
+
+OSK provides tools for adding, removing, and creating new applications. 
+
+## 5. Design Your Mission
 
 Mission design is a complex process with many technical trades. This overview highlights the important steps and their relevance to FSW and the OSK.  It primarily asks questions to help you think about your own situation.  If you are interested in training or consultation services please send an email to <a href="mailto:dmccomas63@gmail.com">OSK Support</a>.
 There are two common cFS architectural views: the layered view and the app view (a.k.a. lollipop diagram). The blue components are from the cFS, the yellow components are from OSK, and the green components are mission specific. 
