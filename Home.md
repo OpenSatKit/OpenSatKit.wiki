@@ -2,7 +2,7 @@
 
 The kit combines three powerful open source tools to achieve these goals: Ball Aerospace Corporation's [COSMOS](http://cosmosrb.com/) command and control platform for embedded systems, NASA's [cFS](https://cfs.gsfc.nasa.gov/), and NASA's [42 Simulator](https://sourceforge.net/projects/fortytwospacecraftsimulation/).
 
-![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Block%20Diagram.jpg)
+![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Block%20Diagram.png)
 
 Follow these instructions to get started...
 
