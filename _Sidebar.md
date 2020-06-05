@@ -6,7 +6,7 @@
 ## Learn the core Flight Executive
 * Coming soon
 
-## Learn about pre-installed Apps
+## Learn Pre-installed Apps
 * Coming soon
 
 ## Develop Apps
