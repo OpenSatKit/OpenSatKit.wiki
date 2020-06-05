@@ -3,7 +3,7 @@
 ## Introduction
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
 
-## Learn the core Flight Executive
+## Learn the cFS Framework
 * Coming soon
 
 ## Learn Pre-installed Apps
