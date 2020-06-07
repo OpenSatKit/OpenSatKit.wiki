@@ -1,4 +1,4 @@
-# [OpenSatKit YouTube Channel](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) Training Videos
+# [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
 ## Introduction
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
