@@ -4,7 +4,7 @@
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
 
 ## Learn the cFS Framework
-* Coming soon
+* [cFE Event Service](https://www.youtube.com/watch?v=-MR67hA1m0E)
 
 ## Learn Pre-installed Apps
 * Coming soon
