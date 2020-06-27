@@ -5,6 +5,7 @@
 
 ## Learn the cFS Framework
 * [cFE Event Service](https://www.youtube.com/watch?v=-MR67hA1m0E)
+* [cFE Software Bus](https://www.youtube.com/watch?v=QO6C3DUbGF8)
 
 ## Learn Pre-installed Apps
 * Coming soon
