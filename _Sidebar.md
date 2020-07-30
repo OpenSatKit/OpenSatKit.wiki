@@ -4,12 +4,15 @@
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
 
 ## Learn the cFS Framework
+* cFE Executive Service coming soon...
 * [cFE Event Service](https://www.youtube.com/watch?v=-MR67hA1m0E)
 * [cFE Software Bus](https://www.youtube.com/watch?v=QO6C3DUbGF8)
 * [cFE Table Service](https://www.youtube.com/watch?v=He9WE8rJcCg)
+* cFE Time Service coming soon...
 
 ## Learn Pre-installed Apps
-* Coming soon
+* Coming soon...
 
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
+* ["Hello World" App Code Inspection"](https://www.youtube.com/watch?v=0BSMXeq8B5c)
