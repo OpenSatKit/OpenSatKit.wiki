@@ -1,0 +1,7 @@
+* [core Flight Executive Framework](http://github.com/nasa/cFE), Contains the OSALs, PSPs and cFE that are managed and released by the NASA CCB
+* [cFS Bundle](http://github.com/nasa/cFS), Contains the cFE Framework packaged with additional components to create a system that can be built, run and unit tested on a Linux platform
+* [Join the community mailing list](https://lists.nasa.gov/mailman/listinfo/cfs-community)
+* [cFS External Code Interface (ECI) library](https://github.com/nasa/ECI)
+* [cFS Stack Overflow group](https://stackoverflow.com/questions/tagged/core-flight-system)
+* [FSW Workshop Proceedings](http://flightsoftware.jhuapl.edu/)
+* [CCSDS Spacecraft Onboard Interface Services (SOIS) Electronic Data Sheets (EDS)](https://public.ccsds.org/Pubs/876x0b1.pdf)
