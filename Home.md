@@ -8,11 +8,13 @@ Follow these instructions to get started...
 
 ##  1. Install OpenSatKit
 
-Currently only **Ubuntu** is supported. Copy and paste the following line in an Ubuntu terminal window to run the installation shell script. Root privilege is required to install and run OpenSatKit.
+Currently only **Ubuntu 18.04 LTS** is supported. COSMOS is not compatible with Ubuntu 20.04. See COSMOS tickets [1169](https://github.com/BallAerospace/COSMOS/issues/1169) and [1171](https://github.com/BallAerospace/COSMOS/issues/1171) for details.
+
+To install OpenSatKit, copy and paste the following line in an Ubuntu terminal window to run the installation shell script. Root privilege is required to install and run OpenSatKit.
 
 _**bash &lt;(\wget -qO- https://raw.githubusercontent.com/OpenSatKit/OpenSatKit/vendor/install.sh)**_
 
-Please be patient, the installation can take over 30 minutes.
+Please be patient, the installation can take around 30 minutes depending upon your internet and computer resources.
 
 ## 2. Run OpenSatKit
 
