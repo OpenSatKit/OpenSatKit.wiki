@@ -1,6 +1,8 @@
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
 ## Introduction
+* [OSK Purpose](https://www.youtube.com/watch?v=4x7Vsncs5ac&t=7s)
+* [OSK Installation](https://www.youtube.com/watch?v=WFIgmOqIF1s)
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
 
 ## Learn the cFS Framework
