@@ -1,7 +1,7 @@
 Here's an outline of current work and future plans.  These may changed based on user needs and priorities. Please send me comments and suggestions for what would be helpful.
 
 # cFS/App Educational Platform
-* Training videos in development: Performance Monitor Tool, cFE Executive Service, Runtime Environment App Suite 
+* Training videos in development: Runtime Environment App Suite, cFE Executive Service  
 * Solicit community videos especially covering platform ports
 * Create OSK C and C++ demo app tutorial screens and videos (synch with app packaging work below)
 
@@ -17,6 +17,7 @@ Here's an outline of current work and future plans.  These may changed based on 
 * Integrate a hardware target that is commercially available. PiSat is a custom kit used for live demonstrations 
 
 # System
+* Update 42
 * Complete SimpleSat default configuration, example scripts and documentation
 * Improve scripting framework and documentation to make it more intuitive
 * Create simulator interface specification to allow different simulators to be used 
