@@ -12,9 +12,12 @@
 * [cFE Table Service](https://www.youtube.com/watch?v=He9WE8rJcCg)
 * cFE Time Service coming soon...
 
-## Learn Pre-installed Apps
+## Learn Community Apps
 * Coming soon...
 
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
-* ["Hello World" App Code Inspection"](https://www.youtube.com/watch?v=0BSMXeq8B5c)
+* ["Hello World" App Code Inspection](https://www.youtube.com/watch?v=0BSMXeq8B5c)
+
+## Systems Engineering
+* [Perfrmance Monitor](https://www.youtube.com/watch?v=zwWczO-E-7w&t=3s)
