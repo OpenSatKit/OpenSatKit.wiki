@@ -20,4 +20,4 @@
 * ["Hello World" App Code Inspection](https://www.youtube.com/watch?v=0BSMXeq8B5c)
 
 ## Systems Engineering
-* [Perfrmance Monitor](https://www.youtube.com/watch?v=zwWczO-E-7w&t=3s)
+* [Performance Monitor](https://www.youtube.com/watch?v=zwWczO-E-7w&t=3s)
