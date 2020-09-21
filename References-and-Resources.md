@@ -5,3 +5,48 @@
 * [cFS Stack Overflow group](https://stackoverflow.com/questions/tagged/core-flight-system)
 * [FSW Workshop Proceedings](http://flightsoftware.jhuapl.edu/),  Contains many cFS specific presentations as well as general flight software preesentations 
 * [CCSDS Spacecraft Onboard Interface Services (SOIS) Electronic Data Sheets (EDS)](https://public.ccsds.org/Pubs/876x0b1.pdf)
+
+# OSK Community Applications
+ 
+<table>
+  <tr>
+    <th>Application</th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Checksum (CS)</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Data Storage (DS) (CS)</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard File Manager (FM) (CS)</td>
+    <td>2.5.2</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Housekeeping (HK) (CS)</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Health & Safety (HS) (CS)</td>
+    <td>2.3.0</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Limit Checker (LC)</td>
+    <td>2.1.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Memory Dwell (MD)</td>
+    <td>2.3.0</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Memory Manager (MM)</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Stored Command (SC)</td>
+    <td>2.5.0</td>
+  </tr>
+</table>
