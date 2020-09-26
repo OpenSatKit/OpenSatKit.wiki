@@ -11,42 +11,52 @@
 <table>
   <tr>
     <th>Application</th>
-    <th>Version</th>
+    <th>OSK Version</th>
+    <th>Pub Version</th>
   </tr>
   <tr>
     <td>NASA/Goddard Checksum (CS)</td>
     <td>2.4.1</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Data Storage (DS) (CS)</td>
     <td>2.4.1</td>
   </tr>
   <tr>
-    <td>NASA/Goddard File Manager (FM) (CS)</td>
+    <td>NASA/Goddard Data Storage (DS)</td>
+    <td>2.4.1</td>
+    <td>2.5.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard File Manager (FM)</td>
     <td>2.5.2</td>
+    <td>2.5.3</td>
   </tr>
   <tr>
-    <td>NASA/Goddard Housekeeping (HK) (CS)</td>
+    <td>NASA/Goddard Housekeeping (HK)</td>
     <td>2.4.1</td>
+    <td>2.4.2</td>
   </tr>
   <tr>
-    <td>NASA/Goddard Health & Safety (HS) (CS)</td>
+    <td>NASA/Goddard Health & Safety (HS)</td>
+    <td>2.3.0</td>
     <td>2.3.0</td>
   </tr>
   <tr>
     <td>NASA/Goddard Limit Checker (LC)</td>
     <td>2.1.1</td>
+    <td>2.1.1</td>
   </tr>
   <tr>
     <td>NASA/Goddard Memory Dwell (MD)</td>
     <td>2.3.0</td>
+    <td>2.3.2</td>
   </tr>
   <tr>
     <td>NASA/Goddard Memory Manager (MM)</td>
     <td>2.4.1</td>
+    <td>2.4.1</td>
   </tr>
   <tr>
     <td>NASA/Goddard Stored Command (SC)</td>
+    <td>2.5.0</td>
     <td>2.5.0</td>
   </tr>
 </table>
