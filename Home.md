@@ -44,7 +44,60 @@ OSK comes pre-configured with the following SimSat applications. This 'lollipop'
 
 ![SimSat Applications](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/SimSat-Bubble.jpg)
 
-OSK provides tools for adding, removing, and creating new applications. 
+OSK provides tools for adding, removing, and creating new applications. The current OSK community applications include:
+ 
+<table>
+  <tr>
+    <th>Application</th>
+    <th>OSK Version</th>
+    <th>Pub Version</th>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Checksum (CS)</td>
+    <td>2.4.1</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Data Storage (DS)</td>
+    <td>2.4.1</td>
+    <td>2.5.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard File Manager (FM)</td>
+    <td>2.5.2</td>
+    <td>2.5.3</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Housekeeping (HK)</td>
+    <td>2.4.1</td>
+    <td>2.4.2</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Health & Safety (HS)</td>
+    <td>2.3.0</td>
+    <td>2.3.0</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Limit Checker (LC)</td>
+    <td>2.1.1</td>
+    <td>2.1.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Memory Dwell (MD)</td>
+    <td>2.3.0</td>
+    <td>2.3.2</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Memory Manager (MM)</td>
+    <td>2.4.1</td>
+    <td>2.4.1</td>
+  </tr>
+  <tr>
+    <td>NASA/Goddard Stored Command (SC)</td>
+    <td>2.5.0</td>
+    <td>2.5.0</td>
+  </tr>
+</table>
 
 ## 5. Design Your Mission
 
