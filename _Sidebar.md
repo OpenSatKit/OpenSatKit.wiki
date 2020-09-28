@@ -13,7 +13,7 @@
 * cFE Time Service coming soon...
 
 ## Learn Community Apps
-* Coming soon...
+* [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=7upUnU63YFc)
 
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
