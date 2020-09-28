@@ -1,7 +1,7 @@
 Here's an outline of current work and future plans.  These may changed based on user needs and priorities. Please send me comments and suggestions for what would be helpful.
 
 # cFS/App Educational Platform
-* Training videos in development: Runtime Environment App Suite, cFE Executive Service  
+* Training videos in development: Messaging basics, File-Data Management community apps, cFE Executive Service  
 * Solicit community videos especially covering platform ports
 * Create OSK C and C++ demo app tutorial screens and videos (synch with app packaging work below)
 
