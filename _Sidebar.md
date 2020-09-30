@@ -1,3 +1,5 @@
+# [v2.3 Released 9/27/20](https://opensatkit.github.io/journal/Version-2_3-Released.html) 
+
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
 ## Introduction
