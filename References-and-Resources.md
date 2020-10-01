@@ -5,3 +5,4 @@
 * [cFS Stack Overflow group](https://stackoverflow.com/questions/tagged/core-flight-system)
 * [FSW Workshop Proceedings](http://flightsoftware.jhuapl.edu/),  Contains many cFS specific presentations as well as general flight software preesentations 
 * [CCSDS Spacecraft Onboard Interface Services (SOIS) Electronic Data Sheets (EDS)](https://public.ccsds.org/Pubs/876x0b1.pdf)
+* [COSMOS CFDP Engine](https://github.com/visionaspace/cfdp_cosmos)
