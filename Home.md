@@ -22,7 +22,7 @@ Open a terminal window, change directory to OpenSatKit-master/cosmos, and launch
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Launch%20COSMOS.jpg)
 
-Click the green "Start cFS" button to start the cFS. A new terminal window will open displaying the startup messages. This window is not used to interact with the flight software (FSW), it only displays logs messages written by the FSW. 
+Click the green "Start cFS" button to start the cFS. A new terminal window will open displaying the startup messages. The cFS runs in privileged mode so enter your user password when prompted. This window is not used to interact with the flight software (FSW), it only displays log/event messages written by the FSW. 
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Start%20cFS.jpg)
 
