@@ -6,5 +6,4 @@
 * [FSW Workshop Proceedings](http://flightsoftware.jhuapl.edu/),  Contains many cFS specific presentations as well as general flight software preesentations 
 * [CCSDS Spacecraft Onboard Interface Services (SOIS) Electronic Data Sheets (EDS)](https://public.ccsds.org/Pubs/876x0b1.pdf)
 * [COSMOS CFDP Engine](https://github.com/visionaspace/cfdp_cosmos)
-* [COSMOS CFDP Engine](https://github.com/visionaspace/cfdp_cosmos)
 * [ICAROUS (Independent Configurable Architecture for Reliable Operations of Unmanned Systems)](https://github.com/nasa/icarous) is a software architecture that enables the robust integration of mission specific software modules and highly assured core software modules for building safety-centric autonomous unmanned aircraft applications.
