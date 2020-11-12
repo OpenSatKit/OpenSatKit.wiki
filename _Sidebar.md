@@ -1,3 +1,8 @@
+## [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
+* Added NASA's CFDP app & Visiona Space Technology's COSMOS CFDP engine
+* Added Data-File Management Introduction video
+* Added a Data Storage and Telemetry Output table generation tool
+
 ## [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
 * Upgraded to latest 42 version 
 
