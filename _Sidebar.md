@@ -1,6 +1,10 @@
-# [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
+## [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
+* Upgraded to latest 42 version 
 
-# [v2.3 Released 9/27/20](https://opensatkit.github.io/journal/Version-2_3-Released.html) 
+## [v2.3 Released 9/27/20](https://opensatkit.github.io/journal/Version-2_3-Released.html) 
+* Added Runtime Environment Training video
+* Improved KIT_SCH's table management
+* Added packet filteriing to KIT_TO 
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
