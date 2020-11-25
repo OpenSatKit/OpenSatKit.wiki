@@ -26,7 +26,7 @@
 * cFE Time Service coming soon...
 
 ## Learn Community Apps
-* [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=7upUnU63YFc)
+* [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
 * [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://www.youtube.com/watch?v=Y-oxWg8rNB0&t=8s)
 
 ## Develop Apps
