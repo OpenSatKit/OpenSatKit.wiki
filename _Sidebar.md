@@ -27,11 +27,11 @@
 
 ## Learn Community Apps
 * [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
-* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://www.youtube.com/watch?v=Y-oxWg8rNB0&t=8s)
+* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/p3RrovUyLOs)
 
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
 * ["Hello World" App Code Inspection](https://www.youtube.com/watch?v=0BSMXeq8B5c)
 
 ## Systems Engineering
-* [Performance Monitor](https://www.youtube.com/watch?v=zwWczO-E-7w&t=3s)
+* [Performance Monitor](https://youtu.be/yGQDtJgFEXM)
