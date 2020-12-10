@@ -17,6 +17,7 @@
 * [OSK Purpose](https://www.youtube.com/watch?v=4x7Vsncs5ac&t=7s)
 * [OSK Installation](https://www.youtube.com/watch?v=WFIgmOqIF1s)
 * [cFS Overview](https://www.youtube.com/watch?v=gSsV6fDEcAc)
+* [cFS Build Overview](https://youtu.be/a6ykI6qLtSY)
 
 ## Learn the cFS Framework
 * cFE Executive Service coming soon...
