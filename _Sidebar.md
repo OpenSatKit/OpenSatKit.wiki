@@ -28,7 +28,7 @@
 
 ## Learn Community Apps
 * [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
-* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/p3RrovUyLOs)
+* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/Y-oxWg8rNB0)
 
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
