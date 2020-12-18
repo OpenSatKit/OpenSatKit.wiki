@@ -27,9 +27,10 @@
 * cFE Time Service coming soon...
 
 ## Learn Community Apps
+* [OSK App Ops Intro](https://youtu.be/vA5d9morxZg)
 * [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
 * [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/Y-oxWg8rNB0)
-
+* [File Manager App](https://youtu.be/fA3NEw-amws)
 ## Develop Apps
 * [Create "Hello World" App](https://www.youtube.com/watch?v=LspTUdIKAZY)
 * ["Hello World" App Code Inspection](https://www.youtube.com/watch?v=0BSMXeq8B5c)
