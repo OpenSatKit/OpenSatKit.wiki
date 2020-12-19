@@ -1,15 +1,15 @@
-## [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
+## [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
+* Added App Intro and FM videos; Created supporting demo scripts
+* Completed FM app refactor prototype as part of app packaging/distrobution concept evaluation 
+* Enhanced functional test suite base classes to modularize app functional tests 
+
+### [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
 * Added NASA's CFDP app & Visiona Space Technology's COSMOS CFDP engine
 * Added Data-File Management Introduction video
 * Added a Data Storage and Telemetry Output table generation tool
 
-## [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
-* Upgraded to latest 42 version 
-
-## [v2.3 Released 9/27/20](https://opensatkit.github.io/journal/Version-2_3-Released.html) 
-* Added Runtime Environment Training video
-* Improved KIT_SCH's table management
-* Added packet filteriing to KIT_TO 
+### [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
+* Upgraded to latest 42 version
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
