@@ -4,15 +4,10 @@
 * Added prototype MQTT library and app to explore using MQTT to command containerized cFS in the cloud 
 * Moved app init JSON configuration file and childmgr utility into the OSK app C framework
 
-## [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
-* Added App Intro and FM videos; Created supporting demo scripts
-* Completed FM app refactor prototype as part of app packaging/distrobution concept evaluation 
-
-### [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
-* Added NASA's CFDP app & Visiona Space Technology's COSMOS CFDP engine
-
-### [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
-* Upgraded to latest 42 version
+### Recent release notes 
+* [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
+* [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
+* [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
