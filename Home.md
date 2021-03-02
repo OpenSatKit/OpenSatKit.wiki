@@ -51,9 +51,9 @@ OSK provides tools for adding, removing, and creating new applications. The curr
  
 <table>
   <tr>
-    <th>Application</th>
-    <th>OSK Version</th>
-    <th>Pub Version</th>
+    <th>Community Application</th>
+    <th>OSK v2.8</th>
+    <th>Published</th>
   </tr>
   <tr>
     <td>NASA/Goddard Checksum (CS)</td>
@@ -62,8 +62,8 @@ OSK provides tools for adding, removing, and creating new applications. The curr
   </tr>
   <tr>
     <td>NASA/Goddard Data Storage (DS)</td>
-    <td>2.4.1</td>
-    <td>2.5.1</td>
+    <td>2.5.2</td>
+    <td>2.5.2</td>
   </tr>
   <tr>
     <td>NASA/Goddard File Manager (FM)</td>
@@ -87,8 +87,8 @@ OSK provides tools for adding, removing, and creating new applications. The curr
   </tr>
   <tr>
     <td>NASA/Goddard Memory Dwell (MD)</td>
-    <td>2.3.0</td>
-    <td>2.3.2</td>
+    <td>2.3.3</td>
+    <td>2.3.3</td>
   </tr>
   <tr>
     <td>NASA/Goddard Memory Manager (MM)</td>
