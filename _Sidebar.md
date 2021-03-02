@@ -26,8 +26,6 @@
 
 ## Learn Community Apps
 * [OSK App Ops Intro](https://youtu.be/vA5d9morxZg)
-* [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
-* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/Y-oxWg8rNB0)
 * [File Manager App](https://youtu.be/fA3NEw-amws)
 * [Housekeeping App](https://youtu.be/gTrRc5KzYe0)
 ## Develop Apps
@@ -35,4 +33,7 @@
 * ["Hello World" App Code Inspection](https://www.youtube.com/watch?v=0BSMXeq8B5c)
 
 ## Systems Engineering
+* [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
+* [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/Y-oxWg8rNB0)
+* [Maint App Group Intro](https://www.youtube.com/watch?v=pzAkAhBR-Pk)
 * [Performance Monitor](https://youtu.be/yGQDtJgFEXM)
