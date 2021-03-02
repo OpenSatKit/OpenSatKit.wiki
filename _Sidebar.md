@@ -1,10 +1,10 @@
-
-## [v2.7 Released 2/16/21](https://opensatkit.github.io/journal/Version-2_7-Released.html) 
-* Added HK video and created supporting demo scripts
-* Added prototype MQTT library and app to explore using MQTT to command containerized cFS in the cloud 
-* Moved app init JSON configuration file and childmgr utility into the OSK app C framework
+## [v2.8 Released 3/1/21](https://opensatkit.github.io/journal/Version-2_8-Released.html)
+* Updated Data Storage (DS) version from 2.4.1 to 2.5.2 and Memory Dwell (MD) version from 2.3.0 to 2.3.3.
+* Upgraded the instrument simulator (ISIM) app so it can support more interesting/realistic operational scenarios. Setting a fault corrupts the simulated science data and three power commands (on, off, and reset) support different operational scenarios. These changes lay the groundwork for demonstrating onboard autonomous fault detection and response.
+* Enhanced the integration scripts so the version number reported in each app’s NoOp event message is verified against the version defined in the app’s OSK JSON description file.
 
 ### Recent release notes 
+* [v2.7 Released 2/16/21](https://opensatkit.github.io/journal/Version-2_7-Released.html)
 * [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
 * [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
 * [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
