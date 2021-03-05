@@ -12,11 +12,10 @@ Currently only **Ubuntu 18.04 LTS** is supported. COSMOS is not compatible with 
 
 _**bash &lt;(\wget -qO- https://raw.githubusercontent.com/OpenSatKit/OpenSatKit/vendor/install.sh)**_
 
-Note when you try to run 'ruby Launcher' for the first time you'll get en error stating you need to run 'bundle install' which you should do. The 'bundle install' in the installation script doesn't seem to work and this issue is captured in OpenSatKit ticket [12](https://github.com/OpenSatKit/OpenSatKit/issues/12).
+Please be patient, the installation can take around 30 minutes depending upon your internet and computer resources. Note when you try to run 'ruby Launcher' for the first time you'll get en error stating you need to run 'bundle install' which you should do. The 'bundle install' in the installation script doesn't seem to work and this problem is captured in [issue 12](https://github.com/OpenSatKit/OpenSatKit/issues/12).
 
-If you have any problems with the installation don't hesitate to contact <dmccomas63@gmail.com>. OSK has many dependencies that sometime change wihtout notice.
+If you have any problems with the installation don't hesitate to contact <dmccomas63@gmail.com>. OSK has many dependencies that sometime change without notice. Also a ['survey issue'](https://github.com/OpenSatKit/OpenSatKit/issues/59) has been created where you can indicate additional platforms you would like to see supported. The intent of this issue is to be a survey, so indicate support if your desired platform has already been mentioned. 
 
-Please be patient, the installation can take around 30 minutes depending upon your internet and computer resources.
 
 ## 2. Run OpenSatKit
 
