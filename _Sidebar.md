@@ -1,13 +1,15 @@
-## [v2.8 Released 3/1/21](https://opensatkit.github.io/journal/Version-2_8-Released.html)
-* Updated Data Storage (DS) version from 2.4.1 to 2.5.2 and Memory Dwell (MD) version from 2.3.0 to 2.3.3.
-* Upgraded instrument simulator (ISIM) app to support more interesting/realistic operational scenarios and lay groundwork onboard autonomous fault detection and response demos.
-* Enhanced the integration scripts to verify version number reported in each app’s NoOp event message against the version defined in the app’s OSK JSON description file.
+## [v2.9 Released 4/13/21](https://opensatkit.github.io/journal/Version-2_9-Released.html)
+* Updated the installation script to support Ubuntu 20.04!
+* Added 'Health & Safety App Group' YouTube video, demo script, and COSMOS enhancements 
+* Defaults to 'quiet terminal': HS aliveness disabled and cFE Time’s flywheel events filtered
+* Added an event log playback feature to KIT_TO
+* Create new Spacecraft Simulator (SCSIM) app for STEM education
 
 ### Recent release notes 
+* [v2.8 Released 3/1/21](https://opensatkit.github.io/journal/Version-2_8-Released.html)
 * [v2.7 Released 2/16/21](https://opensatkit.github.io/journal/Version-2_7-Released.html)
 * [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
 * [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
-* [v2.4 Released 10/19/20](https://opensatkit.github.io/journal/Version-2_4-Released.html) 
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
