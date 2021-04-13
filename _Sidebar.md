@@ -27,6 +27,7 @@
 ## Systems Engineering
 * [Runtime Environment: CI, SCH, TO](https://www.youtube.com/watch?v=p3RrovUyLOs)
 * [Data-File Management Intro: CF, DS, FM, HK, TFTP](https://youtu.be/Y-oxWg8rNB0)
+* [Health&Safety App Group Intro: CS, HS](https://youtu.be/Nmp9ACvATHY)
 * [Maint App Group Intro: MD, MM](https://www.youtube.com/watch?v=pzAkAhBR-Pk)
 * [Performance Monitor](https://youtu.be/yGQDtJgFEXM)
 
