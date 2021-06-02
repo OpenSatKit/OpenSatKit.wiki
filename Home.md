@@ -35,64 +35,8 @@ To start OSK, open a terminal window, change directory to ~/OpenSatKit-master/co
 
 ## References and Resources
 
-1. OSK cFS community apps & tool versions 
-2. OSK Roadmap
-3. cFS Resources and References
-4. cFS Platform Page
-5. API updates from 6.7.1 to cFE 7.0
-
-OSK provides tools for adding, removing, and creating new applications. The current OSK community applications include:
- 
-<table>
-  <tr>
-    <th>Community Application</th>
-    <th>OSK v2.8</th>
-    <th>Published</th>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Checksum (CS)</td>
-    <td>2.4.1</td>
-    <td>2.4.1</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Data Storage (DS)</td>
-    <td>2.5.2</td>
-    <td>2.5.2</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard File Manager (FM)</td>
-    <td>2.5.2</td>
-    <td>2.5.3</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Housekeeping (HK)</td>
-    <td>2.4.1</td>
-    <td>2.4.2</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Health & Safety (HS)</td>
-    <td>2.3.0</td>
-    <td>2.3.0</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Limit Checker (LC)</td>
-    <td>2.1.1</td>
-    <td>2.1.1</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Memory Dwell (MD)</td>
-    <td>2.3.3</td>
-    <td>2.3.3</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Memory Manager (MM)</td>
-    <td>2.4.1</td>
-    <td>2.4.1</td>
-  </tr>
-  <tr>
-    <td>NASA/Goddard Stored Command (SC)</td>
-    <td>2.5.0</td>
-    <td>2.5.0</td>
-  </tr>
-</table>
-
+1. [OSK cFS community apps & tool versions](https://github.com/OpenSatKit/OpenSatKit/wiki/OSK-cFS-community-apps-&-tool-versions) 
+2. [cFS Platform List](https://github.com/OpenSatKit/cfs-platform-list)
+3. [cFS Resources](https://github.com/OpenSatKit/OpenSatKit/wiki/References-and-Resources)
+4. [OSK Roadmap](https://github.com/OpenSatKit/OpenSatKit/wiki/Roadmap)
+5. TBD - Notes on migrating apps from from 6.7.1 to cFE 7.0
