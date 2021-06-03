@@ -22,9 +22,9 @@ If you have any problems with the installation don't hesitate to contact <dmccom
 
 ## 2. Run OpenSatKit
 
-OSK is always launched in the same manner as shown below. Once the main page is displayed select the tab that corresponds to your goal. The following links provide a summary of each goal with a link to a quick start guide and more details are provided within OSK itself.
+OSK is always launched in the same manner as shown below. Once the main page is displayed select the tab that corresponds to your goal. The [OSK QUick Start Guide] explains the over all OSK system. The following links naviagte to a webpage summary of each goal that also includes a link a quick startguide specific to each goal.
 
-1. Mission FSW: Develop a cFS-based spacecraft flight software (FSW) system. 
+1. [Mission FSW](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW): Develop a cFS-based spacecraft flight software (FSW) system. 
 2. cFS FSW Engineering: Learn the core Flight Executive (cFE) and how to develop and test cFS applications.
 3. Pi-Sat: Use OSK’s COSMOS configuration to remotely operate a cFS deployment on a Raspberry Pi.  
 4. Sandbox: Use OSK as a general-purpose tool for education, research, and development.
