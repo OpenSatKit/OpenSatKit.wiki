@@ -1,1 +1,0 @@
-![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK-Logo-2563-1458.png)
