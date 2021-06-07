@@ -1,15 +1,14 @@
-## [v2.9 Released 4/13/21](https://opensatkit.github.io/journal/Version-2_9-Released.html)
-* Updated the installation script to support Ubuntu 20.04!
-* Added 'Health & Safety App Group' YouTube video, demo script, and COSMOS enhancements 
-* Defaults to 'quiet terminal': HS aliveness disabled and cFE Time’s flywheel events filtered
-* Added an event log playback feature to KIT_TO
-* Create new Spacecraft Simulator (SCSIM) app for STEM education
+## [v3.0 Released 6/4/21](https://opensatkit.github.io/journal/Version-3_0-Released.html)
+* Refactored main screen to support four workflows:
+ 1. cFS-based mission FSW development
+ 2. cFS FSW education
+ 3. cFS Raspberry Pi with COSMOS control
+ 4. Research and development
 
 ### Recent release notes 
+* [v2.9 Released 4/13/21](https://opensatkit.github.io/journal/Version-2_9-Released.html)
 * [v2.8 Released 3/1/21](https://opensatkit.github.io/journal/Version-2_8-Released.html)
-* [v2.7 Released 2/16/21](https://opensatkit.github.io/journal/Version-2_7-Released.html)
-* [v2.6 Released 12/18/20](https://opensatkit.github.io/journal/Version-2_6-Released.html) 
-* [v2.5 Released 11/12/20](https://opensatkit.github.io/journal/Version-2_5-Released.html) 
+
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
