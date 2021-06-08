@@ -9,4 +9,7 @@
 * [COSMOS CFDP Engine](https://github.com/visionaspace/cfdp_cosmos)
 ## Complete cFS Systems
 * [ICAROUS (Independent Configurable Architecture for Reliable Operations of Unmanned Systems)](https://github.com/nasa/icarous) is a software architecture that enables the robust integration of mission specific software modules and highly assured core software modules for building safety-centric autonomous unmanned aircraft applications.
+* [NASA Operational Simulator for Small Satellites (NOS3)](https://github.com/nasa/nos3) is a suite of tools developed by NASA's Katherine Johnson Independent Verification and Validation (IV&V) Facility to aid in areas such as software development, integration & test (I&T), mission operations/training, verification and validation (V&V), and software systems check-out.
 * [Windhover Labs](https://www.windhoverlabs.com/) drone autopilot [Airliner](https://github.com/WindhoverLabs/airliner) using [PX4](https://github.com/PX4/PX4-Autopilot) flight control algorithms.
+## Other Space Software Resources 
+[Awesome Space](https://github.com/orbitalindex/awesome-space) is a curated list of space-related code, APIs, data, and other resources.
