@@ -13,3 +13,6 @@
 * [Windhover Labs](https://www.windhoverlabs.com/) drone autopilot [Airliner](https://github.com/WindhoverLabs/airliner) using [PX4](https://github.com/PX4/PX4-Autopilot) flight control algorithms.
 ## Other Space Software Resources 
 [Awesome Space](https://github.com/orbitalindex/awesome-space) is a curated list of space-related code, APIs, data, and other resources.
+## Real-time Operating System (RTOS)
+* [FreeRTOS](https://github.com/FreeRTOS/) is Amazon Web Service's RTOS for microcontrollers
+* [RTEMS (Real-Time Executive for Multiprocessor Systems)](http://www.rtems.com/) is [OAR's](http://www.oarcorp.com/) full featured RTOS designed for deeply embedded systems that supports a variety of open API and interface standards.
