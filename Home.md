@@ -41,4 +41,4 @@ To start OSK, open a terminal window, change directory to ~/OpenSatKit-master/co
 2. [cFS Platform List](https://github.com/OpenSatKit/cfs-platform-list)
 3. [cFS Resources](https://github.com/OpenSatKit/OpenSatKit/wiki/References-and-Resources)
 4. [OSK Roadmap](https://github.com/OpenSatKit/OpenSatKit/wiki/Roadmap)
-5. TBD - Notes on migrating apps from from 6.7.1 to cFE 7.0
+5. [Notes on migrating apps from from 6.7.1 to cFE 7.0](https://github.com/OpenSatKit/OpenSatKit/wiki/App-Migration-Notes-from-cFE-6.7-to-7.0)
