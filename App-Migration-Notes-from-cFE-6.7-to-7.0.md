@@ -74,27 +74,40 @@ sed -i 's/CFE_ES_DEFAULT_CRC/CFE_MISSION_ES_DEFAULT_CRC/g' *.h
 * Example substitutions are below:
 
 **Old Open Example**
-`  int32 FileHandle;`
-`  FileHandle = OS_open(Filename, OS_READ_WRITE, 0)`
+
+int32 FileHandle;
+
+FileHandle = OS_open(Filename, OS_READ_WRITE, 0)
+
 **New**
-`  int32      Status;`
-`  osal_id_t  FileHandle;`
-   
-`  Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_NONE, OS_READ_WRITE);`
-`  if (Status == OS_SUCCESS)`
-`  ...`
+
+int32      Status;
+
+osal_id_t  FileHandle;
+
+Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_NONE, OS_READ_WRITE);
+
+if (Status == OS_SUCCESS)
+
+...
 
 **Old Create Example**
-`   int32 FileHandle;`
-`   FileHandle = OS_creat(Filename, OS_WRITE_ONLY);`
+
+int32 FileHandle;
+
+FileHandle = OS_creat(Filename, OS_WRITE_ONLY);
 
 **New:**
-`   int32      Status;`
-`   osal_id_t  FileHandle;`
 
-`   Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_CREATE | OS_FILE_FLAG_TRUNCATE, OS_READ_WRITE);`
-`   if (Status == OS_SUCCESS)`
-`   ...`
+int32      Status;
+
+osal_id_t  FileHandle;
+
+Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_CREATE | OS_FILE_FLAG_TRUNCATE, OS_READ_WRITE);
+
+if (Status == OS_SUCCESS)
+
+...
 
 ## SB: New Buffer and Message Design
 * *Buffer* and *Message* distinction.  A *Buffer* refers to the generic piece of data that is moved on the Software Bus.  By enforcing alignment at the level of the software bus buffers, unnecessary padding/alignment of local messages is avoided, and the software bus buffer can be cast to any local message type.  A *Message* can be thought of as a specific case of a *Buffer*.  In general, an application will receive a buffer from the Software Bus, cast that buffer to a message type, and then process the specific message.  For message processing, a new message module was added to abstract the header format from software bus operations.  All the accesses to the header info (typically just MsgId, size, type) from the software bus now utilize APIs, such that different message formats can be supported (via alternate message module implementations) without any impact to SB.
@@ -153,6 +166,7 @@ sed -i 's/CFE_ES_DEFAULT_CRC/CFE_MISSION_ES_DEFAULT_CRC/g' *.h
    
 * A message processing function needs to cast from a const SB buffer pointer to a const user message type
 * Change all CFE_SB_MsgPtr_t to CFE_SB_Buffer_t
+
    bool CmdFunction(const CFE_SB_Buffer_t* SbBufPtr)
 
       const  UserMsg_t *UserMsg = (const UserMsg_t*) SbBufPtr;
@@ -161,7 +175,7 @@ sed -i 's/CFE_ES_DEFAULT_CRC/CFE_MISSION_ES_DEFAULT_CRC/g' *.h
 
 * When sending data on the Software Bus, an application developer can choose to send a Message or a Buffer.  Sending a message is simpler, and the CFE_SB_TransmitMsg is almost a direct substitution for CFE_SB_SendMsg.
 
-CFE_SB_SendMsg à CFE_SB_TransmitMsg
+CFE_SB_SendMsg => CFE_SB_TransmitMsg
 
 * However, when performing a zero-copy send, a Buffer is transmitted.  The CFE_SB_ZeroCopyGetPtr and CFE_SB_ZeroCopyReleasePtr API calls now use Buffers and a CFE_SB_TransmitBuffer API call will send the buffer:
 
