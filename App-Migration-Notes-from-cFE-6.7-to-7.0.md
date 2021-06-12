@@ -4,7 +4,7 @@ This page summarizes changes that need to be made to upgrade to cFE Caelum. Stil
 
 I was upgrading from cFE 6.7.1 so I'm not sure whether a change is due to 7.0 or between 6.7.1 and 7.0. Thanks to Beth Timmons and Joe Hickey for their inputs and explanations.
 
-## Uniform API design for return status and return valuess 
+## Uniform API design for return status and return values
 * Functions return status and values that need to be returned are returned through an argument. These changes impact local variable declarations and often impact error case event message parameters.
 
 ## Refactored cFE directory structure and API header file exposure
@@ -64,50 +64,6 @@ sed -i 's/CFE_ES_DEFAULT_CRC/CFE_MISSION_ES_DEFAULT_CRC/g' *.h
 
 ## ES: CFE_ES_RegisterChildTask() Deprecated
 - Remove *CFE_ES_RegisterChildTask()*
-
-## OSAL: Replace OS_open and OS_create with OS_OpenCreate
-* *OS_open()* and *OS_creat()* deprecated
-* They have been combined into a single function, OS_OpenCreate
-* Flags provided to *OS_OpenCreate()* distinguish between opening and creating
-* The file handle and return status have been separated into two variables so it's more work than a substitution. FIle handle is a parameter and not a return value
-* Code structure and status reporting will be impacted
-* Example substitutions are below:
-
-**Old Open Example**
-
-int32 FileHandle;
-
-FileHandle = OS_open(Filename, OS_READ_WRITE, 0)
-
-**New**
-
-int32      Status;
-
-osal_id_t  FileHandle;
-
-Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_NONE, OS_READ_WRITE);
-
-if (Status == OS_SUCCESS)
-
-...
-
-**Old Create Example**
-
-int32 FileHandle;
-
-FileHandle = OS_creat(Filename, OS_WRITE_ONLY);
-
-**New:**
-
-int32      Status;
-
-osal_id_t  FileHandle;
-
-Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_CREATE | OS_FILE_FLAG_TRUNCATE, OS_READ_WRITE);
-
-if (Status == OS_SUCCESS)
-
-...
 
 ## SB: New Buffer and Message Design
 * *Buffer* and *Message* distinction.  A *Buffer* refers to the generic piece of data that is moved on the Software Bus.  By enforcing alignment at the level of the software bus buffers, unnecessary padding/alignment of local messages is avoided, and the software bus buffer can be cast to any local message type.  A *Message* can be thought of as a specific case of a *Buffer*.  In general, an application will receive a buffer from the Software Bus, cast that buffer to a message type, and then process the specific message.  For message processing, a new message module was added to abstract the header format from software bus operations.  All the accesses to the header info (typically just MsgId, size, type) from the software bus now utilize APIs, such that different message formats can be supported (via alternate message module implementations) without any impact to SB.
@@ -205,7 +161,6 @@ CFE_MSG_Size_t *Size;
 
 CFE_MSG_GetSize((const CFE_MSG_Message_t *)NewEntry), &Size);
 
-
 ## Endian
 * CFE_MAKE_BIG16 need to include new header #include "cfe_endian.h"
 
@@ -214,5 +169,56 @@ CFE_MSG_GetSize((const CFE_MSG_Message_t *)NewEntry), &Size);
 * struct sockaddr_in => OS_SockAddr_t
 * Look at [CI_LAB](https://github.com/nasa/ci_lab/) and [TO_LAB](https://github.com/nasa/to_lab/) for examples
 
+## OSAL: OS_open() and OS_create() deprecated
+* Replace *OS_open()* and *OS_creat()* with OS_OpenCreate()
+* They have been combined into a single function, OS_OpenCreate
+* Flags provided to *OS_OpenCreate()* distinguish between opening and creating
+* The file handle and return status have been separated into two variables so it's more work than a substitution. FIle handle is a parameter and not a return value
+* Code structure and status reporting will be impacted
+* Example substitutions are below:
 
+**Old Open Example**
 
+int32 FileHandle;
+
+FileHandle = OS_open(Filename, OS_READ_WRITE, 0)
+
+**New**
+
+int32      Status;
+
+osal_id_t  FileHandle;
+
+Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_NONE, OS_READ_WRITE);
+
+if (Status == OS_SUCCESS)
+
+...
+
+**Old Create Example**
+
+int32 FileHandle;
+
+FileHandle = OS_creat(Filename, OS_WRITE_ONLY);
+
+**New:**
+
+int32      Status;
+
+osal_id_t  FileHandle;
+
+Status = OS_OpenCreate(&FileHandle, Filename, OS_FILE_FLAG_CREATE | OS_FILE_FLAG_TRUNCATE, OS_READ_WRITE);
+
+if (Status == OS_SUCCESS)
+
+...
+
+## OSAL: OS_opendir(), OS_readdir() Deprecated 
+* See osapi-dir.h
+* *OS_opendir()* => int32 OS_DirectoryOpen(osal_id_t *dir_id, const char *path)
+* *OS_readdir()* => int32 OS_DirectoryRead(osal_id_t dir_id, os_dirent_t *dirent)
+* *OS_closedir()* => int32 OS_DirectoryClose(osal_id_t dir_id)
+* Note use of osal_id_t, see below
+
+## OSAL: Object Identifer Design 
+* TBD
