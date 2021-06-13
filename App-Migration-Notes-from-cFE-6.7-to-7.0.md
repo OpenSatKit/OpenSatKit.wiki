@@ -228,3 +228,6 @@ if (Status == OS_SUCCESS)
 
 ## CFE_FS_Decompress() Deprecated
 * *CFE_FS_Decompress()* => *CFE_PSP_Decompress*
+
+## OS_fsBlocksFree() and OS_fsBytesFree() Deprecated 
+* Replace with *int32 OS_FileSysStatVolume(const char *name, OS_statvfs_t *statbuf)* 
