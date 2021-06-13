@@ -222,3 +222,6 @@ if (Status == OS_SUCCESS)
 
 ## OSAL: Object Identifer Design 
 * TBD
+
+## CFE_TIME_FS2CFESeconds() Deprecated
+* *CFE_TIME_FS2CFESeconds()* => *int32 OS_GetLocalTime(OS_time_t *time_struct)*
