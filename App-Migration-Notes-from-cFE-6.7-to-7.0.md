@@ -225,3 +225,6 @@ if (Status == OS_SUCCESS)
 
 ## CFE_TIME_FS2CFESeconds() Deprecated
 * *CFE_TIME_FS2CFESeconds()* => *int32 OS_GetLocalTime(OS_time_t *time_struct)*
+
+## CFE_FS_Decompress() Deprecated
+* *CFE_FS_Decompress()* => *CFE_PSP_Decompress*
