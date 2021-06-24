@@ -1,23 +1,23 @@
 Here's an outline of current work and future plans.  These may changed based on user needs and priorities. Please send me comments and suggestions for what would be helpful.
 
-# cFS/App Educational Platform
-* Training videos in development: Messaging basics, File-Data Management community apps, cFE Executive Service  
-* Solicit community videos especially covering platform ports
-* Create OSK C and C++ demo app tutorial screens and videos (synch with app packaging work below)
+# System 
+* Update to cFE 7.0 after the NASA apps have been updated
+* Use git submodules for OSK apps
+* Add OSK app unit test
+* Document OSK scripting layer
 
-# App Development Kit
-* Investigate existing tools, create and implement application package design & workflow
-* Refactor File Manager using OSK C app framework
-* Create a File Manager app package to illustrate how current apps could be migrated to OSK app exchange format 
-* Create app packages for OSK app framework libraries and all OSK apps
-* Add unit test and functional test support (needs to be synched with cFE releases that have unit test enhancements)
+# Mission FSW 
+* Update the Mission FSW User's Guide
+* Complete SimpleSat default configuration, example scripts, and documentation
+* Create an Autonomy App Group video, Stored Command and Limit Checker apps
 
-# Kit Extensions
-* Integrate Software Bus Network (SBN) and Bundle Protocol (BP) apps
-* Integrate a hardware target that is commercially available. PiSat is a custom kit used for live demonstrations 
+# cFS FSW Engineering
+* Update the cFS FSW Engineering User's Guide
+* Add an app development tutorial that guides a user from a "Hello World" app to the OSK_C_DEMO app (see R&D below)
 
-# System
-* Complete SimpleSat default configuration, example scripts and documentation
-* Improve scripting framework and documentation to make it more intuitive
-* Create simulator interface specification to allow different simulators to be used 
-* Create and document workflow for creating attitude/orbit control apps and verifying apps in a closed-loop simulation environment
+# Pi-Sat 
+* Create a Pi-Sat cFS target repo that includes a demo hardware I/F app
+* Create a User's Guide that steps a user through installing the Pi-Sat Target and running the demo from COSMOS screen
+  
+# Research & Development, Sandbox Target 
+* Create an OSK C Demo app that uses most of the OSK C framework features that can be used in an app development tutorial
