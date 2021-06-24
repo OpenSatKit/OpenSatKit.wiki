@@ -1,6 +1,7 @@
 Here's an outline of current work and future plans.  These may changed based on user needs and priorities. Please send me comments and suggestions for what would be helpful.
 
 # System 
+* Change JSON parser to [core JSON](https://www.freertos.org/json/index.html)
 * Update to cFE 7.0 after the NASA apps have been updated
 * Use git submodules for OSK apps
 * Add OSK app unit test
