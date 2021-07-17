@@ -6,6 +6,12 @@ The [cFS Framework](https://github.com/nasa/cFE) provides many benefits includin
 
 ![cFS Layer Architecture](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/cFS_Layered_Arch.png)
 
+OpenSatKit helps cFS users with
+**1. [Education](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-FSW-Engineering)**
+2. [Mission FSW](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW) 
+3. [Raspeberry Pi](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat)
+4. [App Research & Developemnt](https://github.com/OpenSatKit/OpenSatKit/wiki/Research-and-Development)
+
 Follow these instructions to get started...
 
 ##  1. Install OpenSatKit
@@ -24,10 +30,10 @@ If you have any problems with the installation don't hesitate to contact <dmccom
 
 ## 2. Run OpenSatKit
 
-OSK is always launched in the same manner as shown below. Once the main page is displayed select the tab that corresponds to your goal. The [OSK Quick Start Guide](https://github.com/OpenSatKit/OpenSatKit/blob/master/docs/OSK-QS-Intro.pdf) explains the over all OSK system. The following links naviagte to a webpage summary of each goal that also includes a link a quick startguide specific to each goal.
+OSK is always launched in the same manner as shown below. Once the main page is displayed select the tab that corresponds to your goal. The [OSK Quick Start Guide](https://github.com/OpenSatKit/OpenSatKit/blob/master/docs/OSK-QS-Intro.pdf) explains the over all OSK system. The following links navigate to a webpage summary of each goal that also includes a link to a quick start guide specific to each goal.
 
-1. [Mission FSW](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW): Develop a cFS-based spacecraft flight software (FSW) system. 
-2. [cFS FSW Engineering](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-FSW-Engineering): Learn the core Flight Executive (cFE) and how to develop and test cFS applications.
+1. [cFS Education](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-FSW-Engineering): Learn the core Flight Executive (cFE) and how to develop and test cFS applications.
+2. [Mission cFS FSW](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW): Develop a cFS-based spacecraft flight software (FSW) system. 
 3. [Pi-Sat](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat): Use OSK’s COSMOS configuration to remotely operate a cFS deployment on a Raspberry Pi.  
 4. [Research & Developemnt](https://github.com/OpenSatKit/OpenSatKit/wiki/Research-and-Development): Use OSK as a general-purpose tool for education and prototyping.
 
