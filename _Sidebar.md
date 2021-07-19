@@ -1,14 +1,11 @@
-## [v3.0 Released 6/4/21](https://opensatkit.github.io/journal/Version-3_0-Released.html)
-* Refactored main screen to support four workflows:
- 1. cFS-based mission FSW development
- 2. cFS FSW education
- 3. cFS Raspberry Pi with COSMOS control
- 4. Research and development
+## [v3.1 Released 7/19/21](https://opensatkit.github.io/journal/Version-3_1-Released.html)
+* Added a new app osk_c_demo to the _Research and Development Sandbox_ target
+* Added an app development tutorial to the _cFS Education cfsat_ target with step-by-step instructions on how to create osk_c_demo
+* Released v1.0 of the [Raspberry Pi Target](https://github.com/OpenSatKit/pi-sat)
 
 ### Recent release notes 
+* [v3.0 Released 6/4/21](https://opensatkit.github.io/journal/Version-3_0-Released.html)
 * [v2.9 Released 4/13/21](https://opensatkit.github.io/journal/Version-2_9-Released.html)
-* [v2.8 Released 3/1/21](https://opensatkit.github.io/journal/Version-2_8-Released.html)
-
 
 # [OpenSatKit Training Videos](https://www.youtube.com/channel/UC2wfvAIkrrgyC4ITwL3zokg/) 
 
