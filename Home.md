@@ -10,7 +10,7 @@ OpenSatKit helps cFS users with
 
 * [**Education**](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-FSW-Engineering)
 * [**Mission FSW**](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW) 
-* [**Raspeberry Pi (Coming in v3.1)**](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat)
+* [**Raspeberry Pi**](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat)
 * [**App Research & Developemnt**](https://github.com/OpenSatKit/OpenSatKit/wiki/Research-and-Development)
 
 Follow these instructions to get started...
@@ -35,7 +35,7 @@ OSK is always launched in the same manner as shown below. Once the main page is 
 
 1. [cFS Education](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-FSW-Engineering): Learn the core Flight Executive (cFE) and how to develop and test cFS applications.
 2. [Mission cFS FSW](https://github.com/OpenSatKit/OpenSatKit/wiki/cFS-based-Mission-FSW): Develop a cFS-based spacecraft flight software (FSW) system. 
-3. [Pi-Sat (Coming in v3.1)](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat): Use OSK’s COSMOS configuration to remotely operate a cFS deployment on a Raspberry Pi.  
+3. [Pi-Sat](https://github.com/OpenSatKit/OpenSatKit/wiki/Pi-Sat): Use OSK’s COSMOS configuration to remotely operate a cFS deployment on a Raspberry Pi.  
 4. [Research & Developemnt](https://github.com/OpenSatKit/OpenSatKit/wiki/Research-and-Development): Use OSK as a general-purpose tool for education and prototyping.
 
 To start OSK, open a terminal window, change directory to ~/OpenSatKit-master/cosmos, and launch COSMOS by typing "ruby Launcher". Next click the "cFS OpenSatKit" button to launch the OpenSatKit home page which has one tab for each user goal.
