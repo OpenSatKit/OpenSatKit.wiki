@@ -1,4 +1,4 @@
-# cFE Caelum (aka 7.0) App Developer Upgrade Notes
+# cFE 6.8 App Developer Upgrade Notes
 
 This page summarizes changes that need to be made to upgrade to cFE Caelum. Still needs some formating but I wanted to get the notes public frist then clean up.
 
