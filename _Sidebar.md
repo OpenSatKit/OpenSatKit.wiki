@@ -1,9 +1,10 @@
-## [v3.1 Released 7/19/21](https://opensatkit.github.io/journal/Version-3_1-Released.html)
-* Added a new app osk_c_demo to the _Research and Development Sandbox_ target
-* Added an app development tutorial to the _cFS Education cfsat_ target with step-by-step instructions on how to create osk_c_demo
-* Released v1.0 of the [Raspberry Pi Target](https://github.com/OpenSatKit/pi-sat)
+## [v3.2 Released 8/9/21](https://opensatkit.github.io/journal/Version-3_2-Released.html)
+* Created a COSMOS-to-Pi interface that allows the Pi-Sat GPIO demo app to be run from COSMOS over a WiFi connection
+* Released v1.1 of the [Raspberry Pi Target](https://github.com/OpenSatKit/pi-sat) that includes _pictrl_, a python program used to control the COSMOS-PiSat interface
+* Updated [Pi-Sat Quick Start Guide](https://github.com/OpenSatKit/OpenSatKit/blob/master/cosmos/config/targets/PISAT/docs/Pi-Sat-Quick-Start.pdf) to fully describe how to configure and run a remote Pi-Sat target
 
 ### Recent release notes 
+* [v3.1 Released 7/19/21](https://opensatkit.github.io/journal/Version-3_1-Released.html)
 * [v3.0 Released 6/4/21](https://opensatkit.github.io/journal/Version-3_0-Released.html)
 * [v2.9 Released 4/13/21](https://opensatkit.github.io/journal/Version-2_9-Released.html)
 
