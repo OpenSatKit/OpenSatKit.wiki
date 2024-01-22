@@ -1,4 +1,4 @@
-The Ball Aerospace version of COSMOS used in OpenSatKit is no longer maintained. If you can’t install OpenSatKit, searching the [Issues](https://github.com/OpenSatKit/OpenSatKit/issue) and [Discussions](https://github.com/OpenSatKit/OpenSatKit/discussions) is your best option.
+The Ball Aerospace version of COSMOS used in OpenSatKit is no longer maintained. If you can’t install OpenSatKit, searching the [Issues](https://github.com/OpenSatKit/OpenSatKit/issues) and [Discussions](https://github.com/OpenSatKit/OpenSatKit/discussions) is your best option.
 I have a new project called [cFS Basecamp](https://github.com/cfs-tools/cfs-basecamp) that provides a cFS training and application development environment.  Basecamp includes [cFS-based educational projects](https://openmissionstack.com/projects) that use an [App Store](https://github.com/orgs/cfs-apps/repositories) so apps required by a project can be downloaded and installed with a couple of clicks.
 
 ***
