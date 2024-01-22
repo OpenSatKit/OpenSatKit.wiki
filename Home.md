@@ -1,4 +1,9 @@
-[**OpenSatKit**](https://opensatkit.github.io/) is a multi-facet platform for working with NASA’s open-source core Flight System (cFS).  OSK supports developing cFS-based mission flight software (FSW), learning how to engineer cFS apps, controlling a remote cFS system on a Raspberry Pi, and developing prototype R&D cFS apps.  OSK combines three powerful open-source platforms to achieve these goals: Ball Aerospace Corporation's [COSMOS](http://cosmosrb.com/) command and control platform for embedded systems, NASA's [cFS](https://github.com/nasa/cfs) ( [NASA cFS Homepage](https://cfs.gsfc.nasa.gov/)), and Eric Stoneking's [42 Simulator](https://github.com/ericstoneking/42). 
+The Ball Aerospace version of COSMOS used in OpenSatKit is no longer maintained. If you can’t install OpenSatKit, searching the [Issues](https://github.com/OpenSatKit/OpenSatKit/issue) and [Discussions](https://github.com/OpenSatKit/OpenSatKit/discussions) is your best option.
+I have a new project called [cFS Basecamp](https://github.com/cfs-tools/cfs-basecamp) that provides a cFS training and application development environment.  Basecamp includes [cFS-based educational projects](https://openmissionstack.com/projects) that use an [App Store](https://github.com/orgs/cfs-apps/repositories) so apps required by a project can be downloaded and installed with a couple of clicks.
+
+***
+
+[**OpenSatKit**](https://opensatkit.github.io/) is a multi-facet platform for working with NASA’s open-source core Flight System (cFS).  OSK supports developing cFS-based mission flight software (FSW), learning how to engineer cFS apps, controlling a remote cFS system on a Raspberry Pi, and developing prototype R&D cFS apps.  OSK combines three powerful open-source platforms to achieve these goals: Ball Aerospace Corporation's [COSMOS](http://cosmosrb.com/) command and control platform for embedded systems, NASA's [cFS](https://github.com/nasa/cfs) ([NASA cFS Homepage](https://cfs.gsfc.nasa.gov/)), and Eric Stoneking's [42 Simulator](https://github.com/ericstoneking/42). 
 
 ![](https://github.com/OpenSatKit/opensatkit.github.io/blob/master/img/OSK%20Block%20Diagram.png)
 
